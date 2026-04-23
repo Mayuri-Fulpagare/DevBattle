@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "What is the time complexity of a binary search tree lookup in the worst case?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "correctIndex": 2,
+    "category": "DSA",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 2,
+    "question": "Which HTTP method is idempotent?",
+    "options": ["POST", "PATCH", "PUT", "None of the above"],
+    "correctIndex": 2,
+    "category": "Web Dev",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "In Solidity, which keyword is used to prevent reentrancy attacks natively in an interface?",
+    "options": ["payable", "nonReentrant", "There is no native keyword", "modifier"],
+    "correctIndex": 2,
+    "category": "Blockchain",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 4,
+    "question": "What does a React 'useEffect' hook do when an empty dependency array [] is passed?",
+    "options": ["Runs on every render", "Runs only once on mount", "Runs only on unmount", "Throws an error"],
+    "correctIndex": 1,
+    "category": "React",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "In Git, what does 'git rebase' do?",
+    "options": ["Creates a new branch", "Merges a branch into master", "Applies commits on top of another base tip", "Deletes uncommitted changes"],
+    "correctIndex": 2,
+    "category": "Tools",
+    "difficulty": "Medium"
+  }
+]
